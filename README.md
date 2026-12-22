@@ -187,7 +187,6 @@ Potential improvements to expand the application's functionality include:
 **Dagmawi Megra**
 
 - GitHub: [@CODA29](https://github.com/CODA29)
-- Portfolio: [Personal Portfolio](https://coda29.github.io/portfolio/)
 
 ## License
 
